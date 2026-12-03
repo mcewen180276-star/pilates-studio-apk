@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.pilates.studio'
+ compileSdk 35
+ defaultConfig { applicationId 'com.pilates.studio'; minSdk 23; targetSdk 34; versionCode 1; versionName '1.0' }
+ signingConfigs { stable { storeFile rootProject.file('pilates-signing.jks'); storePassword 'pilates-local'; keyAlias 'pilates'; keyPassword 'pilates-local' } }
+ buildTypes { debug { signingConfig signingConfigs.stable } }
+}
